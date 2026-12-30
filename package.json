@@ -1,0 +1,33 @@
+{
+  "name": "source-claw",
+  "version": "0.1.0",
+  "description": "Source Claw — a source-code learning assistant extension for Pi.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "source-code-learning",
+    "tutor"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/state.test.ts tests/extension.test.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}
