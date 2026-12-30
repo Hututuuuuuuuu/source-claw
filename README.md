@@ -4,6 +4,8 @@ Source Claw 是一个以**源码学习助手**为核心的 Pi 扩展。它不替
 
 这个项目从对 [`earendil-works/pi`](https://github.com/earendil-works/pi) 的源码学习实践开始，目标是让 TypeScript 基础较弱的人也能沿着真实执行路径读懂 ai coding agent。
 
+仓库：[github.com/Hututuuuuuuuu/source-claw](https://github.com/Hututuuuuuuuu/source-claw)。
+
 ## 现在能做什么
 
 - `/claw start [源码目录]`：设定源码根目录（省略时用当前工作目录），记录一份学习状态快照，并发送一小步 Source Claw 教学提示。
@@ -24,7 +26,7 @@ Source Claw 是一个以**源码学习助手**为核心的 Pi 扩展。它不替
 pi -e D:\GitWarehouse\pi-reading\claw
 ```
 
-推送后也可以从 GitHub 安装（Git URL 的来源由 Pi 管理）：
+源码已发布在 GitHub，可以让 Pi 直接从 Git 来源安装：
 
 ```powershell
 pi install git:github.com/Hututuuuuuuuu/source-claw

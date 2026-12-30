@@ -60,7 +60,13 @@ The RPC request `{"type":"get_commands"}` returned success, including:
 
 Also, `pi --help` with the same `-e ...\claw` exited 0 and printed normal help.
 
+## GitHub publication
+
+- Created public repository: https://github.com/Hututuuuuuuuu/source-claw
+- Pushed `main`; the initial publication commit was `454b3bcdcf1c9065274a334ae632db86f133a7c7`, matching local and remote HEAD at that moment.
+- Repository topics: `pi-package`, `pi-extension`, `source-code-learning`, `tutor`.
+
 ## Not yet verified
 
 - A full model-driven lesson with a real LLM and credentials.
-- Loading via a published npm or GitHub source (the repository has not been pushed yet).
+- Installing this package through the GitHub URL with `pi install ...` (the repository is pushed; the install path itself has not been exercised).
